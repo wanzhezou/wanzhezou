@@ -16,6 +16,7 @@ I like questions that sit between people and data: how language reveals what peo
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![statsmodels](https://img.shields.io/badge/statsmodels-4051B5?style=flat&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
@@ -25,9 +26,8 @@ I like questions that sit between people and data: how language reveals what peo
 
 | Project | What it does | Methods |
 |---|---|---|
-| [**Stress Language on Reddit vs. Twitter**](https://github.com/wanzhezou/stress-language-reddit-twitter) | Compares how stress shows up linguistically across two platforms and tests how well NLP models detect stressed posts | NLP, text classification, linguistic feature analysis |
-| [**Clickbait Headline Classifier**](https://github.com/wanzhezou/clickbait-headline-classifier) | Classifies news headlines as clickbait or not | Logistic regression, text features, model evaluation |
-| [**Can AI Chatbots Change Policy Attitudes?**](https://github.com/wanzhezou/ai-chatbot-persuasion-experiment) | A survey experiment design comparing a live AI chatbot conversation with a static AI-written message, using NYC congestion pricing as the case | Experimental design, causal inference, survey research |
+| [**Stress Language on Reddit vs. Twitter**](https://github.com/wanzhezou/stress-language-reddit-twitter) | Shows that stress sounds personal on Reddit but public on Twitter, and that only part of the stress vocabulary carries over between platforms (r = 0.37), which limits how well stress detectors transfer | NLP, Empath lexicons, Fightin' Words log-odds, Cohen's d with bootstrap CIs |
+| [**Can AI Chatbots Change Policy Attitudes?**](https://github.com/wanzhezou/ai-chatbot-persuasion-experiment) | A three-arm survey experiment design that tests whether chatting with an AI persuades more than reading an AI-written message with the same arguments, with a simulation-based power analysis | Experimental design, OLS with baseline adjustment, power analysis |
 
 ## 📫 Get in touch
 
