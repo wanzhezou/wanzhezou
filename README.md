@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Lexie Zou 👋
 
-<!--
-**wanzhezou/wanzhezou** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a graduate student in the **Quantitative Methods in the Social Sciences (QMSS) MA program at Columbia University**, working toward roles in **data science and research analysis**.
 
-Here are some ideas to get you started:
+I like questions that sit between people and data: how language reveals what people are going through, how new technologies like AI chatbots shape public opinion, and how careful study design can make those answers trustworthy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔍 What I work on
+
+- **Natural Language Processing**: text classification, linguistic pattern analysis, social media text
+- **Machine Learning**: supervised learning, model evaluation, neural networks
+- **Causal and Survey Research**: survey experiments, research design, quantitative social science methods
+- **Data Analysis and Visualization**: turning messy data into clear findings
+
+## 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat&logo=r&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## 📌 Featured Projects
+
+| Project | What it does | Methods |
+|---|---|---|
+| [**Stress Language on Reddit vs. Twitter**](https://github.com/wanzhezou/stress-language-reddit-twitter) | Compares how stress shows up linguistically across two platforms and tests how well NLP models detect stressed posts | NLP, text classification, linguistic feature analysis |
+| [**Clickbait Headline Classifier**](https://github.com/wanzhezou/clickbait-headline-classifier) | Classifies news headlines as clickbait or not | Logistic regression, text features, model evaluation |
+| [**Can AI Chatbots Change Policy Attitudes?**](https://github.com/wanzhezou/ai-chatbot-persuasion-experiment) | A survey experiment design comparing a live AI chatbot conversation with a static AI-written message, using NYC congestion pricing as the case | Experimental design, causal inference, survey research |
+
+## 📫 Get in touch
+
+- Email: [lexiezou7@gmail.com](mailto:lexiezou7@gmail.com)
